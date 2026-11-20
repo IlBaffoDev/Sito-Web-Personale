@@ -64,7 +64,7 @@
 <main id="main">
 
 <h1>Informativa sulla privacy</h1>
-<p class="updated">Gestore Costi Veicoli — ultimo aggiornamento: 13 novembre 2026</p>
+<p class="updated">Gestore Costi Veicoli — ultimo aggiornamento: 20 novembre 2026</p>
 
 <h2>Titolare del trattamento</h2>
 <p>
@@ -299,7 +299,9 @@
     servizio esterno a cui le tue domande vengano spedite.</li>
   <li><strong>Distributori più vicini e consiglio sul pieno</strong>: l'app scarica l'elenco
     pubblico dei distributori e dei prezzi (uguale per tutti) e fa i confronti in locale. La tua
-    posizione non viene trasmessa a nessuno per questa funzione, come già descritto più sotto.</li>
+    posizione non viene trasmessa a nessuno per questa funzione, come già descritto più sotto. Fa
+            eccezione la scelta «Elettrico»: le colonnine di ricarica arrivano da Open Charge Map, e per
+            cercarle l'app invia le tue coordinate (vedi la tabella dei servizi terzi).</li>
   <li><strong>Importazione da CSV o Excel</strong>: il file che scegli viene letto e interpretato
     sul telefono. Non viene caricato su nessun server, né nostro né di terzi; le spese che ne
     risultano diventano dati dell'app come quelle inserite a mano, e seguono le stesse regole
@@ -343,6 +345,15 @@
       possono dedurre in quali zone rifornisci</td>
   </tr>
   <tr>
+    <td>Colonnine di ricarica vicine (scelta «Elettrico» in «Distributori vicini»)</td>
+    <td><code>api.openchargemap.io</code> (Open Charge Map, servizio senza scopo di lucro gestito da una comunità)</td>
+    <td>Le coordinate del punto in cui ti trovi e il raggio di ricerca (50 o 100 km), per ricevere
+    l'elenco delle colonnine della zona, più una chiave che identifica l'app (non te). Quando usi
+    questa scelta, Open Charge Map può quindi sapere in quale zona ti trovi. Nessun altro dato: né il
+    tuo veicolo, né i tuoi rifornimenti. I dati delle colonnine sono della comunità di Open Charge Map
+    e vengono attribuiti nell'app</td>
+  </tr>
+  <tr>
     <td>Segnalazione automatica di crash ed errori imprevisti</td>
     <td><code>sentry.io</code> (Sentry)</td>
     <td>Tipo di errore, traccia dello stack, modello del dispositivo e versione dell'app — mai i
@@ -373,7 +384,10 @@
   viene mai inviata a nessun server per questa funzione. L'app scarica periodicamente un elenco
   pubblico di distributori e prezzi (dati aperti del Ministero delle Imprese e del Made in Italy,
   <code>mimit.gov.it</code>, identici per tutti gli utenti) e calcola la distanza dal tuo dispositivo
-  a ogni distributore interamente in locale, senza mai trasmettere le tue coordinate.
+  a ogni distributore interamente in locale, senza mai trasmettere le tue coordinate. Vale per
+  benzina, diesel, 100 ottani, GPL e metano. <strong>Non vale per la scelta «Elettrico»</strong>: le
+  colonnine di ricarica non sono nei dati aperti del Ministero, e per trovarle l'app manda le tue
+  coordinate a Open Charge Map, come descritto nella tabella qui sopra.
 </p>
 <p>
 Toccando un distributore vicino, l'app apre Mappe di Apple (o Google Maps, se è installata e la
