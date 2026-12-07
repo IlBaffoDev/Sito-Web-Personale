@@ -64,7 +64,7 @@
 <main id="main">
 
 <h1>Informativa sulla privacy</h1>
-<p class="updated">Gestore Costi Veicoli — ultimo aggiornamento: 20 novembre 2026</p>
+<p class="updated">Gestore Costi Veicoli — ultimo aggiornamento: 7 dicembre 2026</p>
 
 <h2>Titolare del trattamento</h2>
 <p>
@@ -151,7 +151,8 @@
     l'hash del PIN segue la chiave del database nel backup cifrato e nel trasferimento, su
     Android in Google Block Store: sul telefono nuovo i dati arrivano protetti dallo stesso PIN.</li>
   <li>Un backup esportato può essere protetto da una password a tua scelta, cifrata con
-    algoritmi standard (AES-256, PBKDF2/HKDF) — se la perdi, nessuno (nemmeno lo sviluppatore)
+    algoritmi standard (AES-256-GCM, chiave ricavata con PBKDF2, dalla 1.0.9 con 600.000
+    iterazioni, e HKDF) — se la perdi, nessuno (nemmeno lo sviluppatore)
     può recuperare il contenuto del backup.</li>
 </ul>
 
@@ -354,26 +355,40 @@
     e vengono attribuiti nell'app</td>
   </tr>
   <tr>
-    <td>Segnalazione automatica di crash ed errori imprevisti</td>
+    <td>Segnalazione automatica di crash, errori e tempi tecnici dell'app</td>
     <td><code>sentry.io</code> (Sentry)</td>
-    <td>Tipo di errore, traccia dello stack, modello del dispositivo e versione dell'app — mai i
-      tuoi dati (veicoli, spese, foto, posizione), usato esclusivamente per individuare e
-      correggere bug</td>
+    <td>Tipo di errore, traccia dello stack, modello del dispositivo e versione dell'app. Dalla
+      versione 1.0.9 anche i tempi tecnici: quanto ci mette l'app ad aprirsi e ad aprire ogni
+      schermata (con il nome della schermata), i fotogrammi lenti o bloccati, la durata delle
+      richieste ai nostri servizi (indirizzo senza parametri né identificativi) e di quattro lavori
+      interni (apertura del database, sincronizzazione, caricamento della Dashboard, widget). Le
+      richieste verso mappe, indirizzi, distributori e colonnine non vengono misurate. Mai i tuoi
+      dati (veicoli, spese, foto, posizione). Usato solo per trovare e correggere bug e
+      rallentamenti</td>
   </tr>
 </table>
 </div>
 <p>
-  Nessuno di questi servizi riceve il tuo nome, la tua email o un identificativo del tuo account.
-  Verso MapTiler viaggia però una chiave che identifica l'app (non te), e in tutti i casi le
+  Nessuno di questi servizi riceve il tuo nome o la tua email; a Sentry arriva solo il codice
+  derivato descritto qui sotto. Verso MapTiler e Open Charge Map viaggia però una chiave che
+  identifica l'app (non te), e in tutti i casi le
   coordinate e l'indirizzo IP sono di per sé dati di localizzazione, che transitano quindi verso
   infrastrutture non gestite da questo sviluppatore. Queste chiamate avvengono solo quando usi
   attivamente quelle funzionalità specifiche.
 </p>
 <p>
-  La segnalazione di crash è l'unica sempre attiva, anche senza account. Ciò che viene inviato è
+  All'apertura l'app legge da Supabase alcune impostazioni uguali per tutti (interruttori delle
+  funzioni, prezzo medio della ricarica, chiave di Open Charge Map), anche senza account: Supabase
+  vede l'indirizzo IP, nessun altro dato.
+</p>
+<p>
+  La segnalazione di crash e dei tempi tecnici è l'unica sempre attiva, anche senza account. I
+  tempi tecnici posso spegnerli per tutti da remoto, senza aggiornare l'app. Ciò che viene inviato è
   limitato a informazioni tecniche: perché l'URL delle richieste di rete non finisca nei rapporti
   — porterebbe con sé le coordinate di un rifornimento — l'app scarta di proposito quella parte dei
-  dati diagnostici prima di spedirli. Se hai un account, agli eventi viene associato un codice
+  dati diagnostici prima di spedirli. Nei tempi tecnici resta solo l'indirizzo delle richieste ai nostri
+  servizi, senza parametri né identificativi; quelle verso mappe, indirizzi, distributori e colonnine
+  non vengono misurate. Se hai un account, agli eventi viene associato un codice
   derivato dal tuo identificativo con una funzione a senso unico: serve a capire quante persone
   colpisce un dato bug e, solo per un account che supera i limiti d'uso del servizio, a ricollegare
   i rapporti a quell'account per fermare un abuso. Per questo i dati di crash e diagnostici sono
@@ -397,9 +412,9 @@ richiesta di rete fatta dall'app in automatico.
 
 <h2>Cosa NON facciamo</h2>
 <ul>
-  <li>Nessun analytics o tracciamento del comportamento d'uso <strong>dentro l'app</strong> —
-    l'unica eccezione è la segnalazione automatica di crash/errori a Sentry (vedi tabella
-    sopra), limitata a informazioni tecniche e mai ai tuoi dati. Quella è attiva da subito,
+  <li>Nessun analytics o tracciamento del comportamento d'uso <strong>dentro l'app</strong>:
+    l'unica eccezione è la segnalazione automatica di crash, errori e tempi tecnici a Sentry
+    (vedi tabella sopra), che misura quanto è veloce l'app, non cosa fai né quanto la usi. Quella è attiva da subito,
     anche senza account: puoi opporti scrivendo all'indirizzo in cima a questa pagina, vedi
     «Perché trattiamo questi dati». Per questo sito web, che è una cosa distinta dall'app, vedi
     la sezione «Questo sito web» più sotto.</li>
@@ -517,8 +532,9 @@ pagamento non li vediamo mai: la transazione è gestita interamente da Apple o d
     veicoli, le spese, le foto, la sincronizzazione fra i tuoi dispositivi e la condivisione con
     le persone che inviti tu. Senza questi dati l'app non può fare ciò per cui esiste.</li>
   <li><strong>Legittimo interesse</strong> (art. 6.1.f GDPR) — la sola segnalazione automatica di
-    crash ed errori, che serve a trovare e correggere difetti che altrimenti resterebbero
-    invisibili. È limitata a informazioni tecniche e non contiene i tuoi dati. Se non vuoi che
+    crash, errori e, dalla 1.0.9, dei tempi tecnici dell'app, che servono a trovare e correggere
+    difetti e rallentamenti che altrimenti resterebbero invisibili. È limitata a informazioni tecniche e non
+    contiene i tuoi dati. Se non vuoi che
     l'app li invii, <strong>puoi opporti scrivendo all'indirizzo in cima a questa pagina</strong>
     e la segnalazione verrà disattivata per te.</li>
 </ul>
@@ -589,8 +605,9 @@ pagamento non li vediamo mai: la transazione è gestita interamente da Apple o d
   nei loro accordi sul trattamento dei dati.
 </p>
 <p>
-  Alcuni servizi accessori si trovano altrove: il servizio di mappe è svizzero e quello di
-  geocodifica è gestito dalla fondazione OpenStreetMap nel Regno Unito — entrambi Paesi per i quali
+  Alcuni servizi accessori si trovano altrove: il servizio di mappe è svizzero; quello di
+  geocodifica (fondazione OpenStreetMap) e quello delle colonnine (Open Charge Map) sono nel
+  Regno Unito: Paesi per i quali
   la Commissione europea ha riconosciuto un livello di protezione adeguato. L'autenticazione e i
   pagamenti passano da Apple e Google secondo le loro condizioni.
 </p>
