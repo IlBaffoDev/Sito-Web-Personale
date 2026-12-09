@@ -1,0 +1,85 @@
+# Gestore Costi Veicoli
+
+> App per iPhone, iPad e Android che tiene in un posto solo tutti i costi di auto e moto: rata, carburante, bollo, assicurazione, revisione e manutenzione. Mostra quanto costa davvero il veicolo ogni mese. È gratis per un veicolo; con Pro i veicoli sono illimitati e si aggiungono funzioni. I dati restano cifrati sul telefono e l'account non è obbligatorio. La fa Andrea Zanasi, in Italia.
+
+Questo file riassume l'app per chi la cita, persone o assistenti. Le fonti complete sono le pagine linkate qui sotto: se qualcosa non torna, vale la pagina dell'app.
+
+## Pagine principali
+
+- [Pagina dell'app](https://azanasi.it/progetti/gestore-costi-veicoli.html): funzioni, prezzi, domande frequenti e calcolatore del costo mensile
+- [Supporto](https://azanasi.it/progetti/gestore-costi-veicoli-supporto.html): guida passo passo e risposte ai problemi comuni
+- [Manuale PDF](https://azanasi.it/assets/manuale-gestore-costi-veicoli.pdf): il manuale completo
+- [Novità](https://azanasi.it/progetti/gestore-costi-veicoli-novita.html): cosa cambia a ogni versione
+- [Privacy](https://azanasi.it/progetti/gestore-costi-veicoli-privacy.html): quali dati usa l'app e perché
+- [Termini](https://azanasi.it/progetti/gestore-costi-veicoli-termini.html): condizioni d'uso e abbonamenti
+- [App Store](https://apps.apple.com/it/app/gestore-costi-veicoli/id6796724562)
+- [Google Play](https://play.google.com/store/apps/details?id=com.gestoreveicoli.app)
+
+## Per chi è
+
+- Chi ha un'auto, una moto, uno scooter, un ciclomotore o una minicar e vuole sapere quanto gli costa davvero.
+- Chi ha più veicoli in famiglia e vuole i conti in un posto solo, anche condivisi con chi guida.
+- Chi paga una rata, un finanziamento o un leasing e vuole il costo reale al mese, non solo la rata.
+- Chi non vuole più dimenticare bollo, assicurazione, revisione e tagliando.
+
+## Domande frequenti, in breve
+
+### Come calcolo quanto mi costa l'auto al mese?
+Segni nell'app le spese del veicolo: pieni, bollo, assicurazione, manutenzione, e la rata se c'è. La Dashboard somma tutto e mostra il costo del mese, con il dettaglio per voce. Puoi vedere anche l'anno e il totale. Per una prima idea senza scaricare nulla c'è il calcolatore sulla pagina dell'app: inserisci rata, carburante al mese, bollo e assicurazione all'anno.
+
+### C'è un'app per ricordare bollo, assicurazione e revisione?
+Sì. In Gestore Costi Veicoli ogni scadenza ha la sua data e una notifica che arriva prima. Tutte le scadenze di tutti i veicoli stanno in una lista sola, ordinata per data. Il tagliando può essere «ogni 12 mesi o 10.000 km»: l'app calcola il prossimo dai chilometri. Le scadenze e le notifiche sono gratis.
+
+### Come vedo quanto consuma davvero la mia auto?
+A ogni pieno segni importo, litri e contachilometri. L'app ricava da sola i km percorsi e il consumo reale, e lo confronta con quello dichiarato. La scheda in Dashboard è gratis; il dettaglio mese per mese è Pro.
+
+### Funziona senza account e senza internet?
+Sì. I dati stanno sul telefono in un database cifrato e non serve un account. Internet serve solo per funzioni facoltative: mappe, prezzi del carburante, distributori e colonnine, e la sincronizzazione se la accendi tu.
+
+### L'Assistente usa un'intelligenza artificiale?
+No. Risponde a domande in italiano, come «quanto ho speso quest'anno?», con conti fatti dall'app sui tuoi dati, sul telefono. Domande e dati non escono dal telefono. L'Assistente è Pro.
+
+### Meglio un foglio di calcolo o un'app?
+Un foglio di calcolo va bene se ti basta una lista di spese. L'app in più ricava consumi e km dai pieni, manda le notifiche delle scadenze, legge lo scontrino dalla foto (Pro) e funziona dal telefono, anche dal widget o dall'orologio. Se hai già uno storico in Excel o CSV, con Pro lo importi.
+
+## Cosa è gratis
+
+- 1 veicolo, per sempre, senza carta di credito.
+- Spese, pieni, consumi e costo reale di possesso.
+- Scadenze con notifiche, tagliando a tempo o a chilometri.
+- Dashboard con il costo del mese, dell'anno e totale; prezzi medi dei carburanti.
+- Viaggi: il costo di un viaggio fra due date, con il costo al km.
+- Profilo e Premi: livelli, 82 medaglie, temi, icone e cornici.
+- Ricerca nelle spese, documenti allegati al veicolo, blocco con PIN o biometria, backup completo.
+- Sincronizzazione facoltativa fra iPhone, iPad e Android con l'accesso Apple o Google.
+- Accesso a una Dash condivisa da qualcun altro.
+
+## Cosa è Pro
+
+Pro si prova gratis per 14 giorni (mensile e annuale). C'è mensile, annuale o a vita; i prezzi aggiornati sono nella sezione [Prezzi](https://azanasi.it/progetti/gestore-costi-veicoli.html#prezzi). Con l'accesso, il Pro comprato su un telefono vale anche sull'altro.
+
+- Veicoli illimitati.
+- Assistente: domande in italiano, risposte dai tuoi dati.
+- Previsione dei prossimi 12 mesi, valore di rivendita e prossimo rifornimento.
+- Consumi mese per mese rispetto al dichiarato.
+- Foto dello scontrino e del contachilometri: l'app compila importo, litri e km.
+- Distributori vicini (benzina, diesel, 100 ottani, GPL, metano) e colonnine di ricarica; consiglio su quando fare il pieno; mappa dei rifornimenti.
+- Tragitti automatici: km, durata e costo stimato, senza salvare il percorso; rimborso chilometrico in PDF o CSV.
+- Leasing con tetto di km: quanti km farai a fine contratto e quanto costano quelli in più.
+- Importazione da Excel e CSV; export di spese e scadenze in PDF e CSV; report annuale in PDF.
+- Libretto digitale del veicolo in PDF, condivisibile per 7 giorni.
+- Invitare altre persone sulla Dash condivisa, in modifica o sola lettura.
+- Widget nella schermata Home. Su iPhone: Siri, «Aggiungi pieno» da Centro di Controllo e tasto Azione, Apple Watch con complicazioni. Su Android: scorciatoie sull'icona e Wear OS.
+
+## Privacy, in breve
+
+- Dati cifrati sul telefono per impostazione predefinita.
+- Sincronizzazione e condivisione solo se le attivi, con accesso Apple o Google; i dati sono visibili solo a te e a chi inviti.
+- I tragitti non registrano il percorso: restano solo km, durata e orari.
+- L'app invia rapporti d'errore e tempi tecnici, senza i tuoi dati. Dettagli nella [privacy](https://azanasi.it/progetti/gestore-costi-veicoli-privacy.html).
+
+## Requisiti
+
+- iPhone e iPad con iOS 17 o successivo.
+- Android 7 o successivo.
+- Apple Watch con watchOS 10 o successivo; Wear OS 3 o successivo.
