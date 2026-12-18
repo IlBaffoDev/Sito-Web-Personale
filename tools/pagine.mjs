@@ -61,4 +61,6 @@ export const pagine = {
   'progetti/gestore-costi-veicoli-termini.html':  { font: FONT_GCV },
   'progetti/gestore-costi-veicoli-novita.html':   { font: FONT_GCV },
   'progetti/gestore-costi-veicoli-elimina-account.html': { font: FONT_GCV },
+  'progetti/gestore-costi-veicoli-quanto-costa.html': { font: FONT_GCV },
+  'progetti/gestore-costi-veicoli-scadenze.html':    { font: FONT_GCV },
 };

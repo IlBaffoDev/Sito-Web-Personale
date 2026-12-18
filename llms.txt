@@ -2,6 +2,8 @@
 
 > App per iPhone, iPad e Android che tiene in un posto solo tutti i costi di auto e moto: rata, carburante, bollo, assicurazione, revisione e manutenzione. Mostra quanto costa davvero il veicolo ogni mese. È gratis per un veicolo; con Pro i veicoli sono illimitati e si aggiungono funzioni. I dati restano cifrati sul telefono e l'account non è obbligatorio. La fa Andrea Zanasi, in Italia.
 
+Aggiornato il 18 dicembre 2026.
+
 Questo file riassume l'app per chi la cita, persone o assistenti. Le fonti complete sono le pagine linkate qui sotto: se qualcosa non torna, vale la pagina dell'app.
 
 ## Pagine principali
@@ -10,6 +12,8 @@ Questo file riassume l'app per chi la cita, persone o assistenti. Le fonti compl
 - [Supporto](https://azanasi.it/progetti/gestore-costi-veicoli-supporto.html): guida passo passo e risposte ai problemi comuni
 - [Manuale PDF](https://azanasi.it/assets/manuale-gestore-costi-veicoli.pdf): il manuale completo
 - [Novità](https://azanasi.it/progetti/gestore-costi-veicoli-novita.html): cosa cambia a ogni versione
+- [Quanto costa mantenere un'auto o una moto](https://azanasi.it/progetti/gestore-costi-veicoli-quanto-costa.html): cifre di ACI e Facile.it con la fonte, le voci del costo, come calcolare il costo al mese, due casi veri
+- [Scadenze di auto e moto](https://azanasi.it/progetti/gestore-costi-veicoli-scadenze.html): revisione, assicurazione RC, bollo e tagliando, con le fonti ufficiali
 - [Privacy](https://azanasi.it/progetti/gestore-costi-veicoli-privacy.html): quali dati usa l'app e perché
 - [Termini](https://azanasi.it/progetti/gestore-costi-veicoli-termini.html): condizioni d'uso e abbonamenti
 - [App Store](https://apps.apple.com/it/app/gestore-costi-veicoli/id6796724562)
@@ -42,6 +46,21 @@ No. Risponde a domande in italiano, come «quanto ho speso quest'anno?», con co
 ### Meglio un foglio di calcolo o un'app?
 Un foglio di calcolo va bene se ti basta una lista di spese. L'app in più ricava consumi e km dai pieni, manda le notifiche delle scadenze, legge lo scontrino dalla foto (Pro) e funziona dal telefono, anche dal widget o dall'orologio (Pro). Se hai già uno storico in Excel o CSV, con Pro lo importi.
 
+## Prezzi
+
+- Gratis: 1 veicolo, per sempre, senza carta di credito.
+- Pro mensile: 0,99 € al mese, con 14 giorni di prova gratuita.
+- Pro annuale: 5,99 € all'anno, con 14 giorni di prova gratuita.
+- Pro a vita: 19,99 €, pagato una volta sola.
+- Stesse funzioni in tutti i piani Pro. Prezzi in euro sugli store italiani.
+
+## Cosa non fa
+
+- Non legge i dati dalla targa: le scadenze si inseriscono una volta, poi si rinnovano.
+- Non paga bollo o assicurazione al posto tuo.
+- Non registra il percorso dei tragitti: restano solo km, durata e orari.
+- È pensata per chi guida in Italia ed è in vendita solo sugli store italiani (App Store e Google Play).
+
 ## Cosa è gratis
 
 - 1 veicolo, per sempre, senza carta di credito.
@@ -56,7 +75,7 @@ Un foglio di calcolo va bene se ti basta una lista di spese. L'app in più ricav
 
 ## Cosa è Pro
 
-Pro si prova gratis per 14 giorni (mensile e annuale). C'è mensile, annuale o a vita; i prezzi aggiornati sono nella sezione [Prezzi](https://azanasi.it/progetti/gestore-costi-veicoli.html#prezzi). Con l'accesso, il Pro comprato su un telefono vale anche sull'altro.
+Pro si prova gratis per 14 giorni (mensile e annuale). C'è mensile (0,99 €/mese), annuale (5,99 €/anno) o a vita (19,99 €); i prezzi sono anche nella sezione [Prezzi](https://azanasi.it/progetti/gestore-costi-veicoli.html#prezzi). Con l'accesso, il Pro comprato su un telefono vale anche sull'altro.
 
 - Veicoli illimitati.
 - Assistente: domande in italiano, risposte dai tuoi dati.
