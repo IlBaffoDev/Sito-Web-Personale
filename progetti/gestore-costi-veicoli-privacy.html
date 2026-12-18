@@ -64,7 +64,7 @@
 <main id="main">
 
 <h1>Informativa sulla privacy</h1>
-<p class="updated">Gestore Costi Veicoli — ultimo aggiornamento: 7 dicembre 2026</p>
+<p class="updated">Gestore Costi Veicoli — ultimo aggiornamento: 18 dicembre 2026</p>
 
 <h2>Titolare del trattamento</h2>
 <p>
@@ -369,6 +369,15 @@
       dati (veicoli, spese, foto, posizione). Usato solo per trovare e correggere bug e
       rallentamenti</td>
   </tr>
+  <tr>
+    <td>Conteggio anonimo della schermata Pro (dalla versione 1.0.11)</td>
+    <td><code>supabase.co</code> (Supabase, Unione Europea)</td>
+    <td>Nessun analytics che ti segue: solo un conteggio anonimo, a settimana, di quante persone aprono la schermata Pro e da quale funzione; nessun id, spegnibile dal server. In pratica arrivano solo la settimana, l'evento (schermata Pro aperta, con la
+      funzione da cui l'hai aperta; prova gratuita avviata; piano acquistato) e nient'altro: niente
+      identificativo tuo o del telefono, niente account, niente ora. Ogni telefono conta al massimo
+      una volta a settimana per voce, e il server conserva solo i totali della settimana. Come per
+      ogni richiesta, Supabase vede l'indirizzo IP, che non viene conservato insieme ai conteggi</td>
+  </tr>
 </table>
 </div>
 <p>
@@ -385,8 +394,9 @@
   vede l'indirizzo IP, nessun altro dato.
 </p>
 <p>
-  La segnalazione di crash e dei tempi tecnici è l'unica sempre attiva, anche senza account. I
-  tempi tecnici posso spegnerli per tutti da remoto, senza aggiornare l'app. Ciò che viene inviato è
+  La segnalazione di crash e dei tempi tecnici e il conteggio anonimo della schermata Pro sono gli
+  unici invii sempre attivi, anche senza account. I tempi tecnici e il conteggio posso spegnerli per
+  tutti da remoto, senza aggiornare l'app. Ciò che viene inviato è
   limitato a informazioni tecniche: perché l'URL delle richieste di rete non finisca nei rapporti
   — porterebbe con sé le coordinate di un rifornimento — l'app scarta di proposito quella parte dei
   dati diagnostici prima di spedirli. Nei tempi tecnici resta solo l'indirizzo delle richieste ai nostri
@@ -415,12 +425,12 @@ richiesta di rete fatta dall'app in automatico.
 
 <h2>Cosa NON facciamo</h2>
 <ul>
-  <li>Nessun analytics o tracciamento del comportamento d'uso <strong>dentro l'app</strong>:
-    l'unica eccezione è la segnalazione automatica di crash, errori e tempi tecnici a Sentry
-    (vedi tabella sopra), che misura quanto è veloce l'app, non cosa fai né quanto la usi. Quella è attiva da subito,
-    anche senza account: puoi opporti scrivendo all'indirizzo in cima a questa pagina, vedi
-    «Perché trattiamo questi dati». Per questo sito web, che è una cosa distinta dall'app, vedi
-    la sezione «Questo sito web» più sotto.</li>
+  <li><strong>Nessun analytics che ti segue: solo un conteggio anonimo, a settimana, di quante persone aprono la schermata Pro e da quale funzione; nessun id, spegnibile dal server.</strong> Dentro l'app non c'è nessuno strumento di analisi del
+    comportamento d'uso, e oltre a quel conteggio (vedi tabella sopra) c'è solo la segnalazione
+    automatica di crash, errori e tempi tecnici a Sentry, che misura quanto è veloce l'app, non cosa
+    fai né quanto la usi. Tutti e due sono attivi da subito, anche senza account: puoi opporti
+    scrivendo all'indirizzo in cima a questa pagina, vedi «Perché trattiamo questi dati». Per questo
+    sito web, che è una cosa distinta dall'app, vedi la sezione «Questo sito web» più sotto.</li>
   <li><strong>Nessuna registrazione dei tuoi percorsi</strong>: nemmeno con i tragitti automatici
     accesi. L'app misura quanto hai percorso, non per dove sei passato.</li>
   <li><strong>Nessun invio delle tue domande o delle tue foto a un servizio di intelligenza
@@ -534,12 +544,15 @@ pagamento non li vediamo mai: la transazione è gestita interamente da Apple o d
   <li><strong>Esecuzione del servizio che hai richiesto</strong> (art. 6.1.b GDPR) — i dati dei
     veicoli, le spese, le foto, la sincronizzazione fra i tuoi dispositivi e la condivisione con
     le persone che inviti tu. Senza questi dati l'app non può fare ciò per cui esiste.</li>
-  <li><strong>Legittimo interesse</strong> (art. 6.1.f GDPR) — la sola segnalazione automatica di
+  <li><strong>Legittimo interesse</strong> (art. 6.1.f GDPR) — la segnalazione automatica di
     crash, errori e, dalla 1.0.9, dei tempi tecnici dell'app, che servono a trovare e correggere
     difetti e rallentamenti che altrimenti resterebbero invisibili. È limitata a informazioni tecniche e non
     contiene i tuoi dati. Se non vuoi che
     l'app li invii, <strong>puoi opporti scrivendo all'indirizzo in cima a questa pagina</strong>
-    e la segnalazione verrà disattivata per te.</li>
+    e la segnalazione verrà disattivata per te. Sempre per legittimo interesse, dalla 1.0.11, il
+    conteggio anonimo della schermata Pro, che serve a capire quali funzioni fanno nascere
+    l'interesse per il Pro: sono solo totali per settimana, senza alcun identificativo, quindi non
+    sono dati che riguardano te.</li>
 </ul>
 <p>
   Non trattiamo dati per finalità di marketing, profilazione o pubblicità, e non c'è nessun
@@ -585,6 +598,9 @@ pagamento non li vediamo mai: la transazione è gestita interamente da Apple o d
     dati personali) sono conservati per <strong>180 giorni</strong>. Da Google arriva solo l'avviso
     di rimborso, che il servizio annota nel registro della licenza (la data del rimborso) e non
     conserva altrove.</li>
+  <li><strong>Conteggio anonimo della schermata Pro</strong>: i totali per settimana restano senza
+    scadenza, perché non contengono nulla che riguardi te; sul telefono, i conteggi non ancora
+    inviati (per esempio senza rete) vengono scartati dopo 8 settimane.</li>
   <li><strong>Copie di sicurezza</strong>: <strong>30 giorni</strong>, vedi «Copie di sicurezza
     del servizio».</li>
   <li><strong>Protezioni antiabuso</strong>: i controlli sulla frequenza delle richieste
