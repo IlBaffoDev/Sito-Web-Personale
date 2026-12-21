@@ -12,7 +12,7 @@ Questo file riassume l'app per chi la cita, persone o assistenti. Le fonti compl
 - [Supporto](https://azanasi.it/progetti/gestore-costi-veicoli-supporto.html): guida passo passo e risposte ai problemi comuni
 - [Manuale PDF](https://azanasi.it/assets/manuale-gestore-costi-veicoli.pdf): il manuale completo
 - [Novità](https://azanasi.it/progetti/gestore-costi-veicoli-novita.html): cosa cambia a ogni versione
-- [Quanto costa mantenere un'auto o una moto](https://azanasi.it/progetti/gestore-costi-veicoli-quanto-costa.html): cifre di ACI e Facile.it con la fonte, le voci del costo, come calcolare il costo al mese, due casi veri
+- [Quanto costa mantenere un'auto o una moto](https://azanasi.it/progetti/gestore-costi-veicoli-quanto-costa.html): cifre di ACI e Facile.it con la fonte, le voci del costo, come calcolare il costo al mese, due esempi
 - [Scadenze di auto e moto](https://azanasi.it/progetti/gestore-costi-veicoli-scadenze.html): revisione, assicurazione RC, bollo e tagliando, con le fonti ufficiali
 - [Privacy](https://azanasi.it/progetti/gestore-costi-veicoli-privacy.html): quali dati usa l'app e perché
 - [Termini](https://azanasi.it/progetti/gestore-costi-veicoli-termini.html): condizioni d'uso e abbonamenti
